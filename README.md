@@ -49,7 +49,9 @@ git push -u origin main
 2. On Vercel, import the same GitHub repository. Set Root Directory to `appointment-scheduler-ui` and Node.js Version to 24.x. Set the production variable `VITE_API_BASE_URL` to your Render HTTPS URL followed by `/api`. The included `vercel.json` configures the build and supports refreshing routes like `/dashboard`.
 3. In Render, set `CORS_ALLOWED_ORIGINS` to the deployed Vercel HTTPS origin, with no trailing slash. After Render redeploys, sign in from the Vercel URL to verify both services.
 
-Use the existing Atlas admin or enable bootstrap with a strong password once on a fresh database. Leave the `local-demo` profile out of the hosted service. Review the shared doctor password before allowing public use.
+The Render Blueprint activates `hosted-demo` for the public MedCare demo. It uses the separate `appointment_scheduler_hosted_demo` database on Atlas and its own generated JWT secret. Sign in with `admin@medcare.com` and `Admin@123`. Use synthetic records in this deployment.
+
+For a deployment with real records, remove the `hosted-demo` profile, use a strong admin password, and replace shared doctor passwords with per-account credentials.
 
 ### Other hosts
 

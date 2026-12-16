@@ -14,3 +14,7 @@ services:
         sync: false
       - key: JWT_SECRET
         generateValue: true
+      - key: SPRING_PROFILES_ACTIVE
+        value: hosted-demo
+      - key: DEMO_JWT_SECRET
+        generateValue: true
