@@ -9,7 +9,7 @@ services:
     healthCheckPath: /v3/api-docs
     envVars:
       - key: CORS_ALLOWED_ORIGINS
-        value: https://pk-medcare.vercel.app
+        value: https://pk-medcare-schedular.vercel.app
       - key: MONGODB_URI
         sync: false
       - key: JWT_SECRET
